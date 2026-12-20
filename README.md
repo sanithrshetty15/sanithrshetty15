@@ -102,7 +102,7 @@
   <img src="https://streak-stats.demolab.com?user=sanithrshetty15&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
-## Contribution Snake
+
 
 <p align="center">
   <picture>
